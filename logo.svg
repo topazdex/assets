@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="none"/>
+
+  <g transform="translate(256,256) scale(1.75) translate(-256,-270)">
+    <!-- Top facets -->
+    <polygon points="150,150 220,150 190,205 110,205" fill="#F4B400"/>
+    <polygon points="235,150 277,150 302,205 210,205" fill="#FFD54A"/>
+    <polygon points="292,150 362,150 402,205 322,205" fill="#F7C600"/>
+
+    <!-- Side and lower facets -->
+    <polygon points="110,220 190,220 245,390" fill="#E2A100"/>
+    <polygon points="210,220 302,220 256,390" fill="#F4B400"/>
+    <polygon points="322,220 402,220 267,390" fill="#F7C600"/>
+  </g>
+</svg>
